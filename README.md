@@ -9,5 +9,3 @@ A browser game set in ancient Babylon that teaches kids programmer thinking: dra
 **Play:** https://noor-muhannad.github.io/lulu-golden-threads/
 
 Single self-contained `index.html` (Arabic, RTL). No install needed.
-
-© Noor Muhannad
